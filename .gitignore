@@ -1,0 +1,13 @@
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 配置
+.idea/
+
+# MuJoCo 日志
+MUJOCO_LOG.TXT
+
+# pytest 缓存
+.pytest_cache/
